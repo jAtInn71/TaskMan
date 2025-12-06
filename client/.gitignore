@@ -1,0 +1,22 @@
+# Dependencies
+node_modules
+
+# Build
+dist
+*.local
+
+# Environment
+.env
+.env.local
+.env.production
+
+# Editor
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
